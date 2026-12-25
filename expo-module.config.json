@@ -1,0 +1,11 @@
+{
+  "platforms": ["apple", "android"],
+  "apple": {
+    "modules": ["DiveComputerModule"],
+    "podspecPath": ["DiveComputer.podspec", "LibDiveComputer.podspec"],
+    "swiftModuleName": "DiveComputer"
+  },
+  "android": {
+    "modules": ["expo.modules.divecomputer.DiveComputerModule"]
+  }
+}

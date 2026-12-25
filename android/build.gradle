@@ -1,0 +1,32 @@
+// SPDX-License-Identifier: LGPL-2.1-or-later
+// Copyright (C) 2026 DiveMind
+// Module « DiveComputer » pour Android : libdivecomputer, le pont C commun et le Bluetooth (BluetoothGatt).
+// Licence LGPL 2.1, comme libdivecomputer.
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+
+group = 'expo.modules.divecomputer'
+version = '0.1.0'
+
+android {
+  namespace "expo.modules.divecomputer"
+  defaultConfig {
+    versionCode 1
+    versionName "0.1.0"
+    consumerProguardFiles "consumer-rules.pro"
+    externalNativeBuild {
+      cmake {
+        // Les téléphones Android récents chargent la mémoire par pages de 16 Ko, et Google Play l'exige.
+        arguments "-DANDROID_STL=none", "-DANDROID_SUPPORT_FLEXIBLE_PAGE_SIZES=ON"
+      }
+    }
+  }
+  // libdivecomputer est livrée comme bibliothèque séparée (libdivecomputer.so), comme le demande la LGPL.
+  externalNativeBuild {
+    cmake {
+      path "CMakeLists.txt"
+    }
+  }
+}
