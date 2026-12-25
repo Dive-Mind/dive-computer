@@ -34,10 +34,10 @@ Each tag of this repository, such as `ios-1.2.0-35`, holds the exact sources of 
 
 You need a Mac with Xcode and your own Apple account, which Apple requires to install an app outside the App Store.
 
-1. **Get the compiled app**, without its signature: `DiveMind-iOS-<version>-<build>.ipa`, in the
-   [releases](https://github.com/Dive-Mind/dive-computer/releases) of this repository. The copy from the App Store will
-   not do: Apple encrypts it. We also send these files and the sources, free of charge, to anyone who asks at
-   contact@dive-mind.com, for at least three years after each version was last distributed.
+1. **Get the compiled app.** Write to contact@dive-mind.com with the version you use. We send, free of charge, the app as
+   compiled, without its signature: `DiveMind-iOS-<version>-<build>.ipa`, and the sources if you want them. The copy from
+   the App Store will not do: Apple encrypts it. This offer stands for at least three years after each version was last
+   distributed.
 2. **Change the library**, then build it. Keep the functions of `common/dc_bridge.h`: the app calls them.
 
    ```sh
@@ -84,10 +84,9 @@ par exemple `ios-1.2.0-35`, contient les sources exactes de cette version de l'a
 
 **Remplacer la bibliothèque sur iPhone.** Il faut un Mac avec Xcode et ton propre compte Apple.
 
-1. Télécharge l'app compilée, sans signature, dans les
-   [versions publiées](https://github.com/Dive-Mind/dive-computer/releases) de ce dépôt. La copie de l'App Store ne
-   convient pas : Apple la chiffre. Nous envoyons aussi ces fichiers et les sources, gratuitement, à toute personne qui
-   les demande à contact@dive-mind.com, pendant au moins trois ans après la dernière distribution de chaque version.
+1. Demande l'app compilée, sans signature, à contact@dive-mind.com, en donnant ta version. Nous l'envoyons
+   gratuitement, avec les sources si tu les veux, pendant au moins trois ans après la dernière distribution de chaque
+   version. La copie de l'App Store ne convient pas : Apple la chiffre.
 2. Modifie la bibliothèque en gardant les fonctions de `common/dc_bridge.h`, puis lance `sh tools/relink/build-ios.sh`.
 3. Dans Xcode, crée une app vide avec un identifiant à toi et lance-la une fois sur ton iPhone : Xcode écrit le profil
    dans `~/Library/Developer/Xcode/UserData/Provisioning Profiles`.
